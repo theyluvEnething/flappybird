@@ -1,6 +1,6 @@
 # Flappybird
 
-A small browser game used in Philipp Gurndin's Git and GitHub classroom demonstration with Edoardo Kimani Bellotto. This repository keeps the actual lesson history so you can inspect each stage and reproduce the workflow yourself.
+A small browser game used in a Git and GitHub classroom demonstration. This repository keeps the actual lesson history so you can inspect each stage and reproduce the workflow yourself.
 
 **Start here:** [run the game](#get-the-game-running), [see the real commits](#what-happened-in-the-classroom), or [recreate the lesson](#recreate-the-workflow-in-your-own-repository).
 
@@ -286,7 +286,7 @@ You now have the same file progression and branch structure as the live lesson. 
 | `git show HASH` | Inspect one commit |
 | `git diff main..origin/fast-bird -- script.js` | Compare the two game versions |
 
-**Clone vs fork:** a clone is a local copy. A fork is a separate repository under your GitHub account. For your own changes to this public project, fork it on GitHub and clone your fork. You can push to your fork without write access to Philipp's repository, then open a pull request to propose your changes.
+**Clone vs fork:** a clone is a local copy. A fork is a separate repository under your GitHub account. For your own changes to this public project, fork it on GitHub and clone your fork. You can push to your fork without write access to this repository, then open a pull request to propose your changes.
 
 **Merge vs push:** merging combines branch histories locally. Pushing uploads commits to a remote. No merge or pull request was completed in this repository's classroom history, so neither is presented as a completed lesson step.
 
